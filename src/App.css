@@ -1,0 +1,63 @@
+ @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Exo+2:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --sun: #FDB813;
+  --mercury: #b5b5b5;
+  --venus: #e8cda0;
+  --earth: #4fa3e0;
+  --mars: #c1440e;
+  --jupiter: #c88b3a;
+  --saturn: #e4d191;
+  --uranus: #7de8e8;
+  --neptune: #5b7fde;
+  --pluto: #a08060;
+
+  --bg-deep: #00010d;
+  --bg-space: #020818;
+  --glow-blue: #00d4ff;
+  --glow-purple: #9b59ff;
+  --text-primary: #e8f4ff;
+  --text-dim: #7a9ec0;
+
+  --font-display: 'Orbitron', sans-serif;
+  --font-body: 'Exo 2', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.app {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.3);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--glow-blue);
+  border-radius: 2px;
+}
+
+::selection {
+  background: rgba(0, 212, 255, 0.3);
+  color: white;
+}
