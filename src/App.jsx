@@ -2,7 +2,7 @@
 import SolarSystem from "./components/SolarSystem";
 import PlanetDetail from "./components/PlanetDetail";
 import Loader from "./components/Loader";
-import StarField from "./components/StarField";
+import StarField from "./components/starField";
 import "./App.css";
 
 export default function App() {
